@@ -83,7 +83,7 @@ Design a semi automatic cardsheet cutting machine which should be operating safe
 |4| |It should collect the cardsheets after cutting|
  
 ## 3.2 Function Tree
-![image](https://user-images.githubusercontent.com/119927379/213920167-6f896e84-1027-4d4f-97ed-dbb6e385b51c.png)
+![image](https://user-images.githubusercontent.com/119927379/213920946-8785fe73-7632-4b06-8bae-19d4efd45488.png)
 
 
 # 3.3 Morphological chat
