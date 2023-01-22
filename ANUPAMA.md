@@ -1,64 +1,76 @@
+# NEED STATEMENT
+Semi-Automatic cardsheet cutting machine
 # PROBLEM STATEMENT
-## NEED STATEMENT
-  Automatic cardsheet cutting machine.
-### 2.1 QUESTION AND ANSWERS
-|SI NO|Questions|Answers|Objective|Functions|constraints|
-|-----|---------|-------|---------|---------|----------|
-|01|What is the size do you want of the machine?|it should be 2*2*2| - |-|yes| 
-|02|how many such machines do you need sir?|we need atleast 2 machines|-|-|yes|
-|03|sir it should be automatic or manual?|it would better if semiautomatic|-|yes|-|
-|04|it should be portable or stable?|it would be better if portable|yes|-|-|
-|05|how many cardsheet should be cut per minute?|atleast 2 to 3 it should cut per minute|-|-|yes|
-|06|can we use solar panels to generate electricity?|yes|yes|-|-|
-|07|Any indication is required while the cardsheet get cut?|yes|-|yes|-|
-|08|what is your budget|less then 3500?|-|-|yes|
-|09|how much volume it should be?|1ft*1ft|-|-|yes|
-|10|what size of cardsheet it should cut?|enter the size of cardsheet|-|-|yes|
-|11|it displayed number of cardsheet cut or not?|yes it displayed|-|yes|-|
-|12|what is the weight of machine?|1-2kg|-|-|yes|
-|13|it should run on solar system or electricity|electricity|yes|-|-|
-|14|cause the base as wood or metal|wood|yes|-|-|
-|15|how much blade to use|1 blade|-|-|yes|
-# 2.2.BASIC SURVEY AND REQUIREMENTS
-|Sl.no|Observations from surveys|Requirements|
-|-----|-------------------------|------------|
-|01|cardsheet cutting machine|it should automatic|
-|02|weight|it should be light in weight|
-|03|size|it should cover the required area|
-|04|cost|it should be within budget|
-|05|design|it should be attractive|
-# 2.3.1 INDETIFYING OBJECTIVE
-|sl.no|objective|
-|-----|--------|
-|01|automatic cardsheet cutting machine|
-|02|use the electricity as power supply|
-|03|use the base as wood|
-# 2.3.2 PROBLEM DEFINITION 
-VERSION 1
-College zerox center need a automatic cardsheet cutting machine it works on electricity as power supply and base is madeup of wood.
-# 2.4.1IDENTIFIYING CONSTRAINTS
-|Sl.no|Constraints|
+College Zerox center is in need of cardsheet cutting machine which cuts the cardsheet of required size
+
+## 2.1 QUESTIONS AND ANSWERS ## 
+|sl.no|Questions|answers|objetive|function|Constraints|
+|-----|---------|-------|--------|--------|-----------|
+|1|which  type of machine do you need|cardsheet cutting machine|yes|-|-|
+|2|what type of machine do you need automatic or semiautomatic|semiautomatic|yes|-|-|
+|3|what should be the size of machine|2ft*2ft*2ft|-|-|yes|
+|4|what is your budget?|less then 4000rs|-|-|yes|
+|5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|yes|
+|6|It should be portable or fixed?|portable|yes|-|-|
+|7|Do you need any indications when machine is on or off?|yes|-|yes|-|
+|8|In what size should the cardsheet be cut?|a2,a4,a6|-|-|yes||
+|9|How many cardsheet it should cut per minute|it should cut atleast 2-3 pieces per minute|-|-|yes|
+|10|what should be the weight of the machine?|5kg|-|-|yes|
+|11|Do you need any sensor?|yes|-|yes|-|
+|12|whether it should contain storage?|yes|yes|-|-|
+|13|Do you need any indication when cardsheet get cuts?|yes|-|yes|-|
+|14|what  all things need to display on the screen before cutting the cardsheet |size of cardsheet and pieces|-|yes|-|
+|15|whether it should cut fixed size of cardsheet or manually input through screen|manually input through screen|-|yes|-|
+|16|which type of blade you require|sharp and standard|yes|-|-|
+|17|How many such machines do you need?|only 1|-|-|yes|
+|18|Does it need any sensor to sense the paper|yes|-|yes|-|
+
+## 2.2 BASIC SURVEY AND REQUIREMENTS
+ |SL.no |Observations from Surveys| Requirements|
+|------|-------------------------|------------|
+|1. |card sheet cutting machine|it should be automatic|
+|2. | Weight | It should be light in weight|
+|3. | Size | It should cover the required area|
+|4. | Cost | It should be within budget|
+|5. | Design | It should be attractive
+## 2.3.1 IDENTIFYING CLIENT'S OBJECTIVE
+|SL.no|objective|
+|-----|---------|
+|1|Semi Automatic card sheet cutting machine|
+|2|Standard and sharp blade|
+|3|Portable|
+|4|Storage |
+## 2.3.2 PROBLEM DEFINITION
+# VERSION 1
+Design a Semi automatic cardsheet cutting machine it should be portable and eco friendly the machine should contain storage for cardsheets.
+## 2.4.1 IDENTIFIYING CONSTRAINTS
+|SL.no|Constraints|
 |-----|-----------|
-|01|budget is less than 3000|
-|02|the volume of the machine is 1ft*1ft|
-|03|enter size of cardsheet|
-|04|weight of machine is 1-2kg|
-|05|one blade is used|
-# 2.4.2PROBLEM DEFINITION
-VERSION 2
-college zerox center need a automatic cardsheet machine it uses electricity as power supply ,it's budget should be less then 3500, enter the size of cardsheet to be cut and it's weight should be 1-2kg and it as only one blade.
-# 2.5.1IDENTIFYING FUNCTION
-|Sl.no|function|
+|1|Budget is less than 4000rs|
+|2|the volume of the machine is 2ft×2ft|
+|3|Machine should cut A2,A4,A6 size of cardsheets|
+|4|Weight of machine is 5kg|
+|5|Machine should cut 2 to 3 pieces of cardsheets per minute|
+|6|Thickness of cardsheet should be 0.05mm to 0.1mm|
+## 2.4.2 PROBLEM DEFINITION 
+## VERSION 2
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly.the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs. machine should cut A4 size cardsheets and weight should be nearly 5kg.
+## 2.5.1 IDENTIFIYING FUNCTIONS
+|SL.no|function|
 |-----|--------|
-|01|it should portable|
-|02|indication after completing cardsheet cutting|
-|03|display the number of cardsheet get cuts|
-|04|show cutting place before cutting|
-# 2.5.2PROBLEM DEFINITION 
-VERSION 3
-college zerox center need a automatic cardsheet cutting machine it uses the electricity as power supply,it's budget should be less then 3500,enter the size of cardsheet to be cut and it's weight should be 1-2kg and it as only one blade.it should be portable and display the number of cardsheet to be cut ans show cutting place before cutting.   
-# 2.6PROBLEM DEFINITION
-College zerox center need a automatic cardsheet cutting machine it uses electricity as power supply ,its budget should be less then 3500,enter the size of cardsheet to be cut and its weight should be 1-2kg and it has only one blade ,it should be portable and display the number of cardsheet to be cut and show the cutting place before cutting to make the cover ofb assignment
+|1|cut the card sheet|
+|2| Indicate that process has been started and also after cutting the cardsheet| 
+|3| Display the number of cardsheet which is Cut|
+|4| It should need sensor to sense the paper|
+## 2.5.2 PROBLEM DEFINITION 
+## VERSION 3
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly. the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and  Machine should indicate when the process has been started and  after cutting the process is completed and it should not cut when the cardsheets are empty in machines.
+## 2.6 PROBLEM DEFINITION
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly. the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and it should cut A4 size cardsheets. Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines and prevents operator injuries while the blade is cutting cardsheet.
+
+
+
+
 
 # 3. Conceptual Design and Product Architecture
 
